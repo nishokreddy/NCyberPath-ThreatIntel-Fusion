@@ -148,3 +148,6 @@ threat_intel_platform/
 ├── run.py                   # One-command launcher
 └── README.md
 ```
+## Project Dashboards
+
+<img width="1919" height="892" alt="image" src="https://github.com/user-attachments/assets/75cb2185-9e95-4ef0-9ad5-852522c09614" />
